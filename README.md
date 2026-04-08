@@ -5,6 +5,9 @@
 
 **No database. No RAG. No Docker. Just markdown + Claude.**
 
+> Not Grokipedia. Your knowledge, your files, your judgment.
+> AI does the maintenance. You do the thinking.
+
 Part of the [ivan-*](https://github.com/vanyiliu) series by [@vanyiliu](https://x.com/vanyiliu)
 
 ---
